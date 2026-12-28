@@ -12,8 +12,13 @@
     <link rel="icon" href="/tempo/icon-192.png" />
     <link rel="apple-touch-icon" href="/tempo/apple-touch-icon.png" />
     <title>Tempo</title>
-    <script type="module" crossorigin src="/tempo/assets/index-D4LI5HtH.js"></script>
-    <link rel="stylesheet" crossorigin href="/tempo/assets/index-DSvd9sHv.css">
+    <script>
+      // Runs before the first paint so a saved choice never flashes the other colors.
+      const theme = localStorage.getItem('tempo-theme');
+      if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+    </script>
+    <script type="module" crossorigin src="/tempo/assets/index-Ou9KeBz2.js"></script>
+    <link rel="stylesheet" crossorigin href="/tempo/assets/index-B1tecJQs.css">
   </head>
   <body>
     <div id="root"></div>
