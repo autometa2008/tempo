@@ -5,20 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="robots" content="noindex" />
     <meta name="color-scheme" content="dark light" />
-    <meta name="theme-color" content="#0B0B0D" media="(prefers-color-scheme: dark)" />
-    <meta name="theme-color" content="#F3F3F5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#151517" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F4F4F6" media="(prefers-color-scheme: light)" />
     <meta name="apple-mobile-web-app-title" content="Tempo" />
     <link rel="manifest" href="/tempo/manifest.webmanifest" />
     <link rel="icon" href="/tempo/icon-192.png" />
     <link rel="apple-touch-icon" href="/tempo/apple-touch-icon.png" />
+    <link rel="preload" href="/tempo/assets/dm-sans-DZLx6dj7.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/tempo/assets/archivo-wide-CwqGEO4M.woff2" as="font" type="font/woff2" crossorigin />
     <title>Tempo</title>
     <script>
       // Runs before the first paint so a saved choice never flashes the other colors.
       const theme = localStorage.getItem('tempo-theme');
       if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
     </script>
-    <script type="module" crossorigin src="/tempo/assets/index-Ou9KeBz2.js"></script>
-    <link rel="stylesheet" crossorigin href="/tempo/assets/index-B1tecJQs.css">
+    <script type="module" crossorigin src="/tempo/assets/index-h1tIk74-.js"></script>
+    <link rel="stylesheet" crossorigin href="/tempo/assets/index-Bvy5q-xY.css">
   </head>
   <body>
     <div id="root"></div>
