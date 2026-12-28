@@ -221,3 +221,16 @@ INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
 DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
 OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+Dexie.js, https://dexie.org
+Copyright (c) 2014-2017 David Fahlander
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+
+Exercise library: most entries are from free-exercise-db, which is in the public domain.
+https://github.com/yuhonas/free-exercise-db
+
+
+Zod, https://zod.dev
+MIT License, Copyright (c) 2025 Colin McDonnell. The MIT License text is the same as the one at the top of this file.
